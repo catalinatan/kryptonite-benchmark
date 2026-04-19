@@ -1,0 +1,480 @@
+2025-11-13 02:05:33,284 - kryptonite_n18 - INFO - ============================================================
+2025-11-13 02:05:33,285 - kryptonite_n18 - INFO - TRAINING + EVALUATION FOR n=18
+2025-11-13 02:05:33,285 - kryptonite_n18 - INFO - ============================================================
+2025-11-13 02:05:33,286 - kryptonite_n18 - INFO - Dataset n=18 loaded
+2025-11-13 02:05:33,286 - kryptonite_n18 - INFO - Input size: 18
+2025-11-13 02:05:33,287 - kryptonite_n18 - INFO - Train samples: 21600, Val: 7200, Test: 7200
+2025-11-13 02:05:33,287 - kryptonite_n18 - INFO - === HYPERPARAMETER TUNING MODE ===
+2025-11-13 02:05:33,288 - kryptonite_n18 - INFO - Total configurations to test: 48
+2025-11-13 02:05:33,288 - kryptonite_n18 - INFO - Dataset complexity factor: 1.8x
+2025-11-13 02:05:33,289 - kryptonite_n18 - INFO - 
+[1/48] Testing params: {'n_epochs': 100, 'batch_size': 32, 'learning_rate': 0.001, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:05:56,876 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6935)
+2025-11-13 02:05:56,877 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6935
+2025-11-13 02:06:16,084 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6931)
+2025-11-13 02:06:16,086 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6931
+2025-11-13 02:06:34,228 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6942)
+2025-11-13 02:06:34,229 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6942
+2025-11-13 02:06:34,230 - kryptonite_n18 - INFO - Average Val Loss: 0.6936
+2025-11-13 02:06:34,230 - kryptonite_n18 - INFO -   *** New best configuration! ***
+2025-11-13 02:06:34,231 - kryptonite_n18 - INFO - 
+[2/48] Testing params: {'n_epochs': 100, 'batch_size': 32, 'learning_rate': 0.001, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:06:56,932 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6933)
+2025-11-13 02:06:56,933 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6933
+2025-11-13 02:07:20,401 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6930)
+2025-11-13 02:07:20,402 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6930
+2025-11-13 02:07:43,808 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6938)
+2025-11-13 02:07:43,810 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6938
+2025-11-13 02:07:43,811 - kryptonite_n18 - INFO - Average Val Loss: 0.6934
+2025-11-13 02:07:43,811 - kryptonite_n18 - INFO -   *** New best configuration! ***
+2025-11-13 02:07:43,812 - kryptonite_n18 - INFO - 
+[3/48] Testing params: {'n_epochs': 100, 'batch_size': 32, 'learning_rate': 0.001, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:08:07,176 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6931)
+2025-11-13 02:08:07,178 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6931
+2025-11-13 02:08:34,752 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6929)
+2025-11-13 02:08:34,753 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6929
+2025-11-13 02:09:01,045 - kryptonite_n18 - INFO - Early stopping at epoch 25 (best val loss: 0.6943)
+2025-11-13 02:09:01,047 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6943
+2025-11-13 02:09:01,047 - kryptonite_n18 - INFO - Average Val Loss: 0.6934
+2025-11-13 02:09:01,047 - kryptonite_n18 - INFO - 
+[4/48] Testing params: {'n_epochs': 100, 'batch_size': 32, 'learning_rate': 0.001, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:09:29,721 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6933)
+2025-11-13 02:09:29,723 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6933
+2025-11-13 02:09:58,149 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6931)
+2025-11-13 02:09:58,151 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6931
+2025-11-13 02:10:25,919 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6928)
+2025-11-13 02:10:25,921 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6928
+2025-11-13 02:10:25,921 - kryptonite_n18 - INFO - Average Val Loss: 0.6931
+2025-11-13 02:10:25,921 - kryptonite_n18 - INFO -   *** New best configuration! ***
+2025-11-13 02:10:25,923 - kryptonite_n18 - INFO - 
+[5/48] Testing params: {'n_epochs': 100, 'batch_size': 32, 'learning_rate': 0.001, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:12:51,850 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.4713
+2025-11-13 02:13:24,604 - kryptonite_n18 - INFO - Early stopping at epoch 23 (best val loss: 0.6931)
+2025-11-13 02:13:24,606 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6931
+2025-11-13 02:13:56,331 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6932)
+2025-11-13 02:13:56,332 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6932
+2025-11-13 02:13:56,332 - kryptonite_n18 - INFO - Average Val Loss: 0.6192
+2025-11-13 02:13:56,333 - kryptonite_n18 - INFO -   *** New best configuration! ***
+2025-11-13 02:13:56,334 - kryptonite_n18 - INFO - 
+[6/48] Testing params: {'n_epochs': 100, 'batch_size': 32, 'learning_rate': 0.001, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:14:39,109 - kryptonite_n18 - INFO - Early stopping at epoch 30 (best val loss: 0.6929)
+2025-11-13 02:14:39,111 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6929
+2025-11-13 02:15:17,953 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6930)
+2025-11-13 02:15:17,954 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6930
+2025-11-13 02:15:57,242 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6933)
+2025-11-13 02:15:57,244 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6933
+2025-11-13 02:15:57,244 - kryptonite_n18 - INFO - Average Val Loss: 0.6931
+2025-11-13 02:15:57,245 - kryptonite_n18 - INFO - 
+[7/48] Testing params: {'n_epochs': 100, 'batch_size': 32, 'learning_rate': 0.0005, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:16:15,573 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6938)
+2025-11-13 02:16:15,575 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6938
+2025-11-13 02:16:33,878 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6931)
+2025-11-13 02:16:33,879 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6931
+2025-11-13 02:16:54,015 - kryptonite_n18 - INFO - Early stopping at epoch 23 (best val loss: 0.6943)
+2025-11-13 02:16:54,016 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6943
+2025-11-13 02:16:54,018 - kryptonite_n18 - INFO - Average Val Loss: 0.6937
+2025-11-13 02:16:54,018 - kryptonite_n18 - INFO - 
+[8/48] Testing params: {'n_epochs': 100, 'batch_size': 32, 'learning_rate': 0.0005, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:17:16,485 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6946)
+2025-11-13 02:17:16,486 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6946
+2025-11-13 02:17:42,605 - kryptonite_n18 - INFO - Early stopping at epoch 30 (best val loss: 0.6936)
+2025-11-13 02:17:42,607 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6936
+2025-11-13 02:18:05,567 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6942)
+2025-11-13 02:18:05,569 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6942
+2025-11-13 02:18:05,570 - kryptonite_n18 - INFO - Average Val Loss: 0.6941
+2025-11-13 02:18:05,570 - kryptonite_n18 - INFO - 
+[9/48] Testing params: {'n_epochs': 100, 'batch_size': 32, 'learning_rate': 0.0005, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:18:30,018 - kryptonite_n18 - INFO - Early stopping at epoch 23 (best val loss: 0.6938)
+2025-11-13 02:18:30,020 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6938
+2025-11-13 02:18:57,630 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6932)
+2025-11-13 02:18:57,631 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6932
+2025-11-13 02:19:25,506 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6945)
+2025-11-13 02:19:25,508 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6945
+2025-11-13 02:19:25,509 - kryptonite_n18 - INFO - Average Val Loss: 0.6938
+2025-11-13 02:19:25,509 - kryptonite_n18 - INFO - 
+[10/48] Testing params: {'n_epochs': 100, 'batch_size': 32, 'learning_rate': 0.0005, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:19:54,214 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6934)
+2025-11-13 02:19:54,216 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6934
+2025-11-13 02:20:23,060 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6933)
+2025-11-13 02:20:23,062 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6933
+2025-11-13 02:20:52,947 - kryptonite_n18 - INFO - Early stopping at epoch 28 (best val loss: 0.6942)
+2025-11-13 02:20:52,949 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6942
+2025-11-13 02:20:52,950 - kryptonite_n18 - INFO - Average Val Loss: 0.6936
+2025-11-13 02:20:52,950 - kryptonite_n18 - INFO - 
+[11/48] Testing params: {'n_epochs': 100, 'batch_size': 32, 'learning_rate': 0.0005, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:21:24,778 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6943)
+2025-11-13 02:21:24,780 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6943
+2025-11-13 02:21:56,505 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6936)
+2025-11-13 02:21:56,506 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6936
+2025-11-13 02:22:29,540 - kryptonite_n18 - INFO - Early stopping at epoch 23 (best val loss: 0.6940)
+2025-11-13 02:22:29,542 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6940
+2025-11-13 02:22:29,543 - kryptonite_n18 - INFO - Average Val Loss: 0.6940
+2025-11-13 02:22:29,543 - kryptonite_n18 - INFO - 
+[12/48] Testing params: {'n_epochs': 100, 'batch_size': 32, 'learning_rate': 0.0005, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:23:08,396 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6939)
+2025-11-13 02:23:08,398 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6939
+2025-11-13 02:23:48,681 - kryptonite_n18 - INFO - Early stopping at epoch 28 (best val loss: 0.6938)
+2025-11-13 02:23:48,682 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6938
+2025-11-13 02:24:32,122 - kryptonite_n18 - INFO - Early stopping at epoch 30 (best val loss: 0.6949)
+2025-11-13 02:24:32,124 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6949
+2025-11-13 02:24:32,125 - kryptonite_n18 - INFO - Average Val Loss: 0.6942
+2025-11-13 02:24:32,125 - kryptonite_n18 - INFO - 
+[13/48] Testing params: {'n_epochs': 100, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:24:43,404 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6929)
+2025-11-13 02:24:43,405 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6929
+2025-11-13 02:24:55,180 - kryptonite_n18 - INFO - Early stopping at epoch 23 (best val loss: 0.6932)
+2025-11-13 02:24:55,182 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6932
+2025-11-13 02:25:05,948 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6936)
+2025-11-13 02:25:05,949 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6936
+2025-11-13 02:25:05,950 - kryptonite_n18 - INFO - Average Val Loss: 0.6932
+2025-11-13 02:25:05,950 - kryptonite_n18 - INFO - 
+[14/48] Testing params: {'n_epochs': 100, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:25:20,426 - kryptonite_n18 - INFO - Early stopping at epoch 28 (best val loss: 0.6936)
+2025-11-13 02:25:20,427 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6936
+2025-11-13 02:25:34,504 - kryptonite_n18 - INFO - Early stopping at epoch 28 (best val loss: 0.6939)
+2025-11-13 02:25:34,506 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6939
+2025-11-13 02:25:48,853 - kryptonite_n18 - INFO - Early stopping at epoch 28 (best val loss: 0.6943)
+2025-11-13 02:25:48,854 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6943
+2025-11-13 02:25:48,854 - kryptonite_n18 - INFO - Average Val Loss: 0.6939
+2025-11-13 02:25:48,854 - kryptonite_n18 - INFO - 
+[15/48] Testing params: {'n_epochs': 100, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:26:02,812 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6931)
+2025-11-13 02:26:02,813 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6931
+2025-11-13 02:26:17,320 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6933)
+2025-11-13 02:26:17,322 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6933
+2025-11-13 02:26:31,221 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6940)
+2025-11-13 02:26:31,222 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6940
+2025-11-13 02:26:31,222 - kryptonite_n18 - INFO - Average Val Loss: 0.6934
+2025-11-13 02:26:31,223 - kryptonite_n18 - INFO - 
+[16/48] Testing params: {'n_epochs': 100, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:26:49,409 - kryptonite_n18 - INFO - Early stopping at epoch 28 (best val loss: 0.6936)
+2025-11-13 02:26:49,411 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6936
+2025-11-13 02:27:07,145 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6931)
+2025-11-13 02:27:07,146 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6931
+2025-11-13 02:27:25,580 - kryptonite_n18 - INFO - Early stopping at epoch 28 (best val loss: 0.6945)
+2025-11-13 02:27:25,581 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6945
+2025-11-13 02:27:25,583 - kryptonite_n18 - INFO - Average Val Loss: 0.6937
+2025-11-13 02:27:25,583 - kryptonite_n18 - INFO - 
+[17/48] Testing params: {'n_epochs': 100, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:27:45,851 - kryptonite_n18 - INFO - Early stopping at epoch 23 (best val loss: 0.6932)
+2025-11-13 02:27:45,853 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6932
+2025-11-13 02:28:09,041 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6936)
+2025-11-13 02:28:09,043 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6936
+2025-11-13 02:28:30,182 - kryptonite_n18 - INFO - Early stopping at epoch 24 (best val loss: 0.6938)
+2025-11-13 02:28:30,183 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6938
+2025-11-13 02:28:30,184 - kryptonite_n18 - INFO - Average Val Loss: 0.6935
+2025-11-13 02:28:30,184 - kryptonite_n18 - INFO - 
+[18/48] Testing params: {'n_epochs': 100, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:28:54,265 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6939)
+2025-11-13 02:28:54,266 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6939
+2025-11-13 02:29:18,332 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6930)
+2025-11-13 02:29:18,334 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6930
+2025-11-13 02:29:41,596 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6940)
+2025-11-13 02:29:41,598 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6940
+2025-11-13 02:29:41,599 - kryptonite_n18 - INFO - Average Val Loss: 0.6936
+2025-11-13 02:29:41,599 - kryptonite_n18 - INFO - 
+[19/48] Testing params: {'n_epochs': 100, 'batch_size': 64, 'learning_rate': 0.0005, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:29:52,828 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6933)
+2025-11-13 02:29:52,830 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6933
+2025-11-13 02:30:03,634 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6933)
+2025-11-13 02:30:03,635 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6933
+2025-11-13 02:30:14,553 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6950)
+2025-11-13 02:30:14,554 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6950
+2025-11-13 02:30:14,554 - kryptonite_n18 - INFO - Average Val Loss: 0.6939
+2025-11-13 02:30:14,555 - kryptonite_n18 - INFO - 
+[20/48] Testing params: {'n_epochs': 100, 'batch_size': 64, 'learning_rate': 0.0005, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:30:28,503 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6936)
+2025-11-13 02:30:28,505 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6936
+2025-11-13 02:30:42,952 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6930)
+2025-11-13 02:30:42,954 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6930
+2025-11-13 02:30:57,016 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6946)
+2025-11-13 02:30:57,018 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6946
+2025-11-13 02:30:57,018 - kryptonite_n18 - INFO - Average Val Loss: 0.6937
+2025-11-13 02:30:57,019 - kryptonite_n18 - INFO - 
+[21/48] Testing params: {'n_epochs': 100, 'batch_size': 64, 'learning_rate': 0.0005, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:31:11,451 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6935)
+2025-11-13 02:31:11,452 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6935
+2025-11-13 02:31:27,085 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6936)
+2025-11-13 02:31:27,086 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6936
+2025-11-13 02:31:41,781 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6939)
+2025-11-13 02:31:41,783 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6939
+2025-11-13 02:31:41,783 - kryptonite_n18 - INFO - Average Val Loss: 0.6937
+2025-11-13 02:31:41,784 - kryptonite_n18 - INFO - 
+[22/48] Testing params: {'n_epochs': 100, 'batch_size': 64, 'learning_rate': 0.0005, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:31:59,360 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6941)
+2025-11-13 02:31:59,362 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6941
+2025-11-13 02:32:16,444 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6933)
+2025-11-13 02:32:16,446 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6933
+2025-11-13 02:32:34,344 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6955)
+2025-11-13 02:32:34,346 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6955
+2025-11-13 02:32:34,347 - kryptonite_n18 - INFO - Average Val Loss: 0.6943
+2025-11-13 02:32:34,348 - kryptonite_n18 - INFO - 
+[23/48] Testing params: {'n_epochs': 100, 'batch_size': 64, 'learning_rate': 0.0005, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:32:52,797 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6942)
+2025-11-13 02:32:52,799 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6942
+2025-11-13 02:33:12,279 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6943)
+2025-11-13 02:33:12,280 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6943
+2025-11-13 02:33:31,888 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6941)
+2025-11-13 02:33:31,890 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6941
+2025-11-13 02:33:31,891 - kryptonite_n18 - INFO - Average Val Loss: 0.6942
+2025-11-13 02:33:31,891 - kryptonite_n18 - INFO - 
+[24/48] Testing params: {'n_epochs': 100, 'batch_size': 64, 'learning_rate': 0.0005, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:33:55,610 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6943)
+2025-11-13 02:33:55,611 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6943
+2025-11-13 02:34:19,163 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6934)
+2025-11-13 02:34:19,164 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6934
+2025-11-13 02:34:42,046 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6945)
+2025-11-13 02:34:42,047 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6945
+2025-11-13 02:34:42,048 - kryptonite_n18 - INFO - Average Val Loss: 0.6941
+2025-11-13 02:34:42,048 - kryptonite_n18 - INFO - 
+[25/48] Testing params: {'n_epochs': 150, 'batch_size': 32, 'learning_rate': 0.001, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:35:00,584 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6936)
+2025-11-13 02:35:00,585 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6936
+2025-11-13 02:35:28,505 - kryptonite_n18 - INFO - Early stopping at epoch 32 (best val loss: 0.6933)
+2025-11-13 02:35:28,506 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6933
+2025-11-13 02:35:46,675 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6938)
+2025-11-13 02:35:46,677 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6938
+2025-11-13 02:35:46,677 - kryptonite_n18 - INFO - Average Val Loss: 0.6936
+2025-11-13 02:35:46,678 - kryptonite_n18 - INFO - 
+[26/48] Testing params: {'n_epochs': 150, 'batch_size': 32, 'learning_rate': 0.001, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:36:11,200 - kryptonite_n18 - INFO - Early stopping at epoch 28 (best val loss: 0.6937)
+2025-11-13 02:36:11,201 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6937
+2025-11-13 02:36:34,527 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6931)
+2025-11-13 02:36:34,528 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6931
+2025-11-13 02:36:58,267 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6933)
+2025-11-13 02:36:58,269 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6933
+2025-11-13 02:36:58,269 - kryptonite_n18 - INFO - Average Val Loss: 0.6934
+2025-11-13 02:36:58,269 - kryptonite_n18 - INFO - 
+[27/48] Testing params: {'n_epochs': 150, 'batch_size': 32, 'learning_rate': 0.001, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:37:22,720 - kryptonite_n18 - INFO - Early stopping at epoch 23 (best val loss: 0.6930)
+2025-11-13 02:37:22,721 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6930
+2025-11-13 02:37:49,208 - kryptonite_n18 - INFO - Early stopping at epoch 25 (best val loss: 0.6930)
+2025-11-13 02:37:49,210 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6930
+2025-11-13 02:38:15,809 - kryptonite_n18 - INFO - Early stopping at epoch 25 (best val loss: 0.6934)
+2025-11-13 02:38:15,811 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6934
+2025-11-13 02:38:15,811 - kryptonite_n18 - INFO - Average Val Loss: 0.6931
+2025-11-13 02:38:15,812 - kryptonite_n18 - INFO - 
+[28/48] Testing params: {'n_epochs': 150, 'batch_size': 32, 'learning_rate': 0.001, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:38:43,437 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6932)
+2025-11-13 02:38:43,439 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6932
+2025-11-13 02:39:15,168 - kryptonite_n18 - INFO - Early stopping at epoch 30 (best val loss: 0.6931)
+2025-11-13 02:39:15,169 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6931
+2025-11-13 02:39:47,110 - kryptonite_n18 - INFO - Early stopping at epoch 30 (best val loss: 0.6939)
+2025-11-13 02:39:47,111 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6939
+2025-11-13 02:39:47,112 - kryptonite_n18 - INFO - Average Val Loss: 0.6934
+2025-11-13 02:39:47,112 - kryptonite_n18 - INFO - 
+[29/48] Testing params: {'n_epochs': 150, 'batch_size': 32, 'learning_rate': 0.001, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:40:20,397 - kryptonite_n18 - INFO - Early stopping at epoch 23 (best val loss: 0.6930)
+2025-11-13 02:40:20,399 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6930
+2025-11-13 02:40:59,275 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6930)
+2025-11-13 02:40:59,277 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6930
+2025-11-13 02:41:32,520 - kryptonite_n18 - INFO - Early stopping at epoch 23 (best val loss: 0.6936)
+2025-11-13 02:41:32,521 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6936
+2025-11-13 02:41:32,522 - kryptonite_n18 - INFO - Average Val Loss: 0.6932
+2025-11-13 02:41:32,522 - kryptonite_n18 - INFO - 
+[30/48] Testing params: {'n_epochs': 150, 'batch_size': 32, 'learning_rate': 0.001, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:42:18,288 - kryptonite_n18 - INFO - Early stopping at epoch 32 (best val loss: 0.6932)
+2025-11-13 02:42:18,289 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6932
+2025-11-13 02:43:02,992 - kryptonite_n18 - INFO - Early stopping at epoch 31 (best val loss: 0.6930)
+2025-11-13 02:43:02,994 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6930
+2025-11-13 02:43:40,218 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6934)
+2025-11-13 02:43:40,219 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6934
+2025-11-13 02:43:40,220 - kryptonite_n18 - INFO - Average Val Loss: 0.6932
+2025-11-13 02:43:40,220 - kryptonite_n18 - INFO - 
+[31/48] Testing params: {'n_epochs': 150, 'batch_size': 32, 'learning_rate': 0.0005, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:43:59,444 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6941)
+2025-11-13 02:43:59,445 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6941
+2025-11-13 02:44:18,703 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6934)
+2025-11-13 02:44:18,705 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6934
+2025-11-13 02:44:38,879 - kryptonite_n18 - INFO - Early stopping at epoch 23 (best val loss: 0.6939)
+2025-11-13 02:44:38,880 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6939
+2025-11-13 02:44:38,881 - kryptonite_n18 - INFO - Average Val Loss: 0.6938
+2025-11-13 02:44:38,881 - kryptonite_n18 - INFO - 
+[32/48] Testing params: {'n_epochs': 150, 'batch_size': 32, 'learning_rate': 0.0005, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:45:03,216 - kryptonite_n18 - INFO - Early stopping at epoch 28 (best val loss: 0.6941)
+2025-11-13 02:45:03,218 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6941
+2025-11-13 02:45:27,538 - kryptonite_n18 - INFO - Early stopping at epoch 28 (best val loss: 0.6933)
+2025-11-13 02:45:27,540 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6933
+2025-11-13 02:45:51,294 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6945)
+2025-11-13 02:45:51,295 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6945
+2025-11-13 02:45:51,296 - kryptonite_n18 - INFO - Average Val Loss: 0.6940
+2025-11-13 02:45:51,296 - kryptonite_n18 - INFO - 
+[33/48] Testing params: {'n_epochs': 150, 'batch_size': 32, 'learning_rate': 0.0005, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:46:14,679 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6935)
+2025-11-13 02:46:14,680 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6935
+2025-11-13 02:46:37,731 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6933)
+2025-11-13 02:46:37,733 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6933
+2025-11-13 02:46:59,983 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6949)
+2025-11-13 02:46:59,984 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6949
+2025-11-13 02:46:59,985 - kryptonite_n18 - INFO - Average Val Loss: 0.6939
+2025-11-13 02:46:59,985 - kryptonite_n18 - INFO - 
+[34/48] Testing params: {'n_epochs': 150, 'batch_size': 32, 'learning_rate': 0.0005, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:47:28,581 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6937)
+2025-11-13 02:47:28,583 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6937
+2025-11-13 02:47:57,156 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6938)
+2025-11-13 02:47:57,157 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6938
+2025-11-13 02:48:24,695 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6947)
+2025-11-13 02:48:24,696 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6947
+2025-11-13 02:48:24,697 - kryptonite_n18 - INFO - Average Val Loss: 0.6941
+2025-11-13 02:48:24,697 - kryptonite_n18 - INFO - 
+[35/48] Testing params: {'n_epochs': 150, 'batch_size': 32, 'learning_rate': 0.0005, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:48:56,329 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6939)
+2025-11-13 02:48:56,331 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6939
+2025-11-13 02:49:30,670 - kryptonite_n18 - INFO - Early stopping at epoch 24 (best val loss: 0.6935)
+2025-11-13 02:49:30,672 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6935
+2025-11-13 02:50:00,741 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6948)
+2025-11-13 02:50:00,742 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6948
+2025-11-13 02:50:00,743 - kryptonite_n18 - INFO - Average Val Loss: 0.6941
+2025-11-13 02:50:00,743 - kryptonite_n18 - INFO - 
+[36/48] Testing params: {'n_epochs': 150, 'batch_size': 32, 'learning_rate': 0.0005, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:50:39,390 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6933)
+2025-11-13 02:50:39,391 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6933
+2025-11-13 02:51:18,087 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6930)
+2025-11-13 02:51:18,089 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6930
+2025-11-13 02:51:56,727 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6943)
+2025-11-13 02:51:56,729 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6943
+2025-11-13 02:51:56,729 - kryptonite_n18 - INFO - Average Val Loss: 0.6935
+2025-11-13 02:51:56,730 - kryptonite_n18 - INFO - 
+[37/48] Testing params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:52:08,040 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6932)
+2025-11-13 02:52:08,041 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6932
+2025-11-13 02:52:21,696 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6936)
+2025-11-13 02:52:21,697 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6936
+2025-11-13 02:52:32,544 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6940)
+2025-11-13 02:52:32,545 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6940
+2025-11-13 02:52:32,547 - kryptonite_n18 - INFO - Average Val Loss: 0.6936
+2025-11-13 02:52:32,547 - kryptonite_n18 - INFO - 
+[38/48] Testing params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:52:46,276 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6935)
+2025-11-13 02:52:46,277 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6935
+2025-11-13 02:52:59,251 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6939)
+2025-11-13 02:52:59,253 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6939
+2025-11-13 02:53:13,044 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6947)
+2025-11-13 02:53:13,046 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6947
+2025-11-13 02:53:13,046 - kryptonite_n18 - INFO - Average Val Loss: 0.6940
+2025-11-13 02:53:13,046 - kryptonite_n18 - INFO - 
+[39/48] Testing params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:53:26,660 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6936)
+2025-11-13 02:53:26,661 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6936
+2025-11-13 02:53:42,935 - kryptonite_n18 - INFO - Early stopping at epoch 25 (best val loss: 0.6931)
+2025-11-13 02:53:42,937 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6931
+2025-11-13 02:53:56,643 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6940)
+2025-11-13 02:53:56,644 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6940
+2025-11-13 02:53:56,646 - kryptonite_n18 - INFO - Average Val Loss: 0.6935
+2025-11-13 02:53:56,646 - kryptonite_n18 - INFO - 
+[40/48] Testing params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:54:13,954 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6933)
+2025-11-13 02:54:13,956 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6933
+2025-11-13 02:54:30,818 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6931)
+2025-11-13 02:54:30,820 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6931
+2025-11-13 02:54:47,613 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6938)
+2025-11-13 02:54:47,615 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6938
+2025-11-13 02:54:47,615 - kryptonite_n18 - INFO - Average Val Loss: 0.6934
+2025-11-13 02:54:47,616 - kryptonite_n18 - INFO - 
+[41/48] Testing params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:55:06,416 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6943)
+2025-11-13 02:55:06,418 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6943
+2025-11-13 02:55:27,740 - kryptonite_n18 - INFO - Early stopping at epoch 24 (best val loss: 0.6933)
+2025-11-13 02:55:27,741 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6933
+2025-11-13 02:55:47,207 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6946)
+2025-11-13 02:55:47,209 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6946
+2025-11-13 02:55:47,210 - kryptonite_n18 - INFO - Average Val Loss: 0.6941
+2025-11-13 02:55:47,210 - kryptonite_n18 - INFO - 
+[42/48] Testing params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:58:00,187 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.4361
+2025-11-13 02:58:25,929 - kryptonite_n18 - INFO - Early stopping at epoch 29 (best val loss: 0.6934)
+2025-11-13 02:58:25,931 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6934
+2025-11-13 02:58:49,734 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6945)
+2025-11-13 02:58:49,735 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6945
+2025-11-13 02:58:49,736 - kryptonite_n18 - INFO - Average Val Loss: 0.6080
+2025-11-13 02:58:49,736 - kryptonite_n18 - INFO -   *** New best configuration! ***
+2025-11-13 02:58:49,737 - kryptonite_n18 - INFO - 
+[43/48] Testing params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.0005, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 02:59:00,635 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6932)
+2025-11-13 02:59:00,636 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6932
+2025-11-13 02:59:12,939 - kryptonite_n18 - INFO - Early stopping at epoch 24 (best val loss: 0.6935)
+2025-11-13 02:59:12,941 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6935
+2025-11-13 02:59:23,777 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6944)
+2025-11-13 02:59:23,779 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6944
+2025-11-13 02:59:23,779 - kryptonite_n18 - INFO - Average Val Loss: 0.6937
+2025-11-13 02:59:23,780 - kryptonite_n18 - INFO - 
+[44/48] Testing params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.0005, 'hidden_size': 256, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 02:59:36,874 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6940)
+2025-11-13 02:59:36,874 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6940
+2025-11-13 02:59:50,002 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6933)
+2025-11-13 02:59:50,003 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6933
+2025-11-13 03:00:03,486 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6943)
+2025-11-13 03:00:03,488 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6943
+2025-11-13 03:00:03,488 - kryptonite_n18 - INFO - Average Val Loss: 0.6939
+2025-11-13 03:00:03,489 - kryptonite_n18 - INFO - 
+[45/48] Testing params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.0005, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 03:00:18,173 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6947)
+2025-11-13 03:00:18,175 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6947
+2025-11-13 03:00:33,492 - kryptonite_n18 - INFO - Early stopping at epoch 23 (best val loss: 0.6944)
+2025-11-13 03:00:33,493 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6944
+2025-11-13 03:00:48,375 - kryptonite_n18 - INFO - Early stopping at epoch 23 (best val loss: 0.6944)
+2025-11-13 03:00:48,377 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6944
+2025-11-13 03:00:48,377 - kryptonite_n18 - INFO - Average Val Loss: 0.6945
+2025-11-13 03:00:48,378 - kryptonite_n18 - INFO - 
+[46/48] Testing params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.0005, 'hidden_size': 512, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 03:01:05,896 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6942)
+2025-11-13 03:01:05,898 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6942
+2025-11-13 03:01:23,065 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6939)
+2025-11-13 03:01:23,067 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6939
+2025-11-13 03:01:39,797 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6945)
+2025-11-13 03:01:39,798 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6945
+2025-11-13 03:01:39,799 - kryptonite_n18 - INFO - Average Val Loss: 0.6942
+2025-11-13 03:01:39,800 - kryptonite_n18 - INFO - 
+[47/48] Testing params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.0005, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 20}
+2025-11-13 03:01:58,361 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6946)
+2025-11-13 03:01:58,362 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6946
+2025-11-13 03:02:17,150 - kryptonite_n18 - INFO - Early stopping at epoch 21 (best val loss: 0.6940)
+2025-11-13 03:02:17,152 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6940
+2025-11-13 03:02:36,816 - kryptonite_n18 - INFO - Early stopping at epoch 22 (best val loss: 0.6950)
+2025-11-13 03:02:36,817 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6950
+2025-11-13 03:02:36,818 - kryptonite_n18 - INFO - Average Val Loss: 0.6945
+2025-11-13 03:02:36,818 - kryptonite_n18 - INFO - 
+[48/48] Testing params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.0005, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 25}
+2025-11-13 03:03:00,917 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6948)
+2025-11-13 03:03:00,918 - kryptonite_n18 - INFO -   Fold 1/3, Val Loss: 0.6948
+2025-11-13 03:03:24,623 - kryptonite_n18 - INFO - Early stopping at epoch 27 (best val loss: 0.6932)
+2025-11-13 03:03:24,624 - kryptonite_n18 - INFO -   Fold 2/3, Val Loss: 0.6932
+2025-11-13 03:03:47,826 - kryptonite_n18 - INFO - Early stopping at epoch 26 (best val loss: 0.6935)
+2025-11-13 03:03:47,827 - kryptonite_n18 - INFO -   Fold 3/3, Val Loss: 0.6935
+2025-11-13 03:03:47,828 - kryptonite_n18 - INFO - Average Val Loss: 0.6938
+2025-11-13 03:03:47,828 - kryptonite_n18 - INFO - 
+=== Best Params: {'n_epochs': 150, 'batch_size': 64, 'learning_rate': 0.001, 'hidden_size': 768, 'optimizer': 'Adam', 'early_stopping_patience': 25} ===
+2025-11-13 03:03:47,830 - kryptonite_n18 - INFO - === Best Avg Validation Loss: 0.6080 ===
+2025-11-13 03:03:47,830 - kryptonite_n18 - INFO - Hyperparameter tuning completed in 3494.5s
+2025-11-13 03:03:47,830 - kryptonite_n18 - INFO - 
+=== Training final model with best config on full train set ===
+2025-11-13 03:04:00,715 - kryptonite_n18 - INFO - Epoch 10/150 - Val Loss: 0.6958, Val Acc: 0.4992
+2025-11-13 03:04:13,676 - kryptonite_n18 - INFO - Epoch 20/150 - Val Loss: 0.6194, Val Acc: 0.6438
+2025-11-13 03:04:26,760 - kryptonite_n18 - INFO - Epoch 30/150 - Val Loss: 0.5071, Val Acc: 0.7496
+2025-11-13 03:04:39,592 - kryptonite_n18 - INFO - Epoch 40/150 - Val Loss: 0.4607, Val Acc: 0.7842
+2025-11-13 03:04:52,449 - kryptonite_n18 - INFO - Epoch 50/150 - Val Loss: 0.4353, Val Acc: 0.8022
+2025-11-13 03:05:05,314 - kryptonite_n18 - INFO - Epoch 60/150 - Val Loss: 0.4034, Val Acc: 0.8281
+2025-11-13 03:05:18,089 - kryptonite_n18 - INFO - Epoch 70/150 - Val Loss: 0.4209, Val Acc: 0.8147
+2025-11-13 03:05:30,870 - kryptonite_n18 - INFO - Epoch 80/150 - Val Loss: 0.3650, Val Acc: 0.8489
+2025-11-13 03:05:43,657 - kryptonite_n18 - INFO - Epoch 90/150 - Val Loss: 0.3673, Val Acc: 0.8514
+2025-11-13 03:05:56,696 - kryptonite_n18 - INFO - Epoch 100/150 - Val Loss: 0.3858, Val Acc: 0.8363
+2025-11-13 03:06:09,519 - kryptonite_n18 - INFO - Epoch 110/150 - Val Loss: 0.3430, Val Acc: 0.8631
+2025-11-13 03:06:22,349 - kryptonite_n18 - INFO - Epoch 120/150 - Val Loss: 0.3178, Val Acc: 0.8775
+2025-11-13 03:06:35,240 - kryptonite_n18 - INFO - Epoch 130/150 - Val Loss: 0.3005, Val Acc: 0.8839
+2025-11-13 03:06:48,163 - kryptonite_n18 - INFO - Epoch 140/150 - Val Loss: 0.3176, Val Acc: 0.8747
+2025-11-13 03:07:00,976 - kryptonite_n18 - INFO - Epoch 150/150 - Val Loss: 0.3061, Val Acc: 0.8815
+2025-11-13 03:07:01,071 - kryptonite_n18 - INFO - Final model - Val loss: 0.2831, Val acc: 0.8965
+2025-11-13 03:07:01,072 - kryptonite_n18 - INFO - 
+=== FINAL EVALUATION ON TEST SET ===
+2025-11-13 03:07:01,157 - kryptonite_n18 - INFO - Test loss: 0.2806, Test accuracy: 0.8989
+2025-11-13 03:07:01,161 - kryptonite_n18 - INFO - Model saved to: models/kryptonite_n18_acc0.8989_20251113_020533.pth
+2025-11-13 03:07:01,162 - kryptonite_n18 - INFO - 
+=== Sample Predictions (Unnormalized Inputs) ===
+2025-11-13 03:07:01,163 - kryptonite_n18 - INFO - Sample # | Input (unnormalized) | Prob | Pred | True
+2025-11-13 03:07:01,164 - kryptonite_n18 - INFO - --------------------------------------------------------------------------------
+2025-11-13 03:07:01,181 - kryptonite_n18 - INFO - 
+============================================================
+2025-11-13 03:07:01,181 - kryptonite_n18 - INFO - === COMPLETED n=18 ===
+2025-11-13 03:07:01,182 - kryptonite_n18 - INFO - Log saved to: logs/kryptonite_n18_20251113_020533.log
+2025-11-13 03:07:01,183 - kryptonite_n18 - INFO - ============================================================
+
